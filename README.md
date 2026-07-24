@@ -1,2 +1,0 @@
-# helmet-detection
-helmet detection
